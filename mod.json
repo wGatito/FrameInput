@@ -1,0 +1,25 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "wgatitogd.frameinput",
+    "name": "FrameInput",
+    "version": "v3.0.0",
+    "developer": "wGatitoGD",
+    "description": "Experimental early input polling designed to improve gameplay responsiveness.",
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enabled",
+            "description": "Enable or disable FrameInput.",
+            "default": true
+        },
+        "early-polling": {
+            "type": "bool",
+            "name": "Early Input Polling",
+            "description": "Poll pending events before drawing the scene during gameplay. Experimental.",
+            "default": true
+        }
+    }
+}
